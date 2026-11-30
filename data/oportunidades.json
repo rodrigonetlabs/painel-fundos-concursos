@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-29T16:06:44.752352+00:00",
-  "total": 13,
+  "atualizado_em": "2026-11-30T20:03:49.138386+00:00",
+  "total": 14,
   "oportunidades": [
     {
       "id": "ted-762837-2026",
@@ -49,6 +49,18 @@
       "madeira": false,
       "novo": false,
       "detetado_em": "2026-11-27T17:19:49.851747+00:00"
+    },
+    {
+      "id": "ted-829164-2026",
+      "titulo": "Portugal – Serviços de consultoria em matéria de saúde e segurança – CP 29 1299/2026 - Prestação de serviços especializados em dados e inteligência artificial para a saúde",
+      "entidade": "Unidade Local de Saúde do Alto Ave, EPE",
+      "tipo": "Concurso Público",
+      "prazo": "2026-12-30T17:00:59Z",
+      "link": "https://ted.europa.eu/en/notice/-/detail/829164-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-11-30T20:03:49.138386+00:00"
     },
     {
       "id": "ted-67886-2026",
