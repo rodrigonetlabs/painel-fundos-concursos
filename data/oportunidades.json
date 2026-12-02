@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-30T20:03:49.138386+00:00",
-  "total": 14,
+  "atualizado_em": "2026-12-02T04:11:17.343635+00:00",
+  "total": 15,
   "oportunidades": [
     {
       "id": "ted-762837-2026",
@@ -51,6 +51,18 @@
       "detetado_em": "2026-11-27T17:19:49.851747+00:00"
     },
     {
+      "id": "ted-837972-2026",
+      "titulo": "Portugal – Serviços de implementação de software – ISI.PR.26.013 - Evolução do sistema de gestão empresarial e documental com adoção de inteligência artificial na APS",
+      "entidade": "APS - Administração dos Portos de Sines e do Algarve, SA",
+      "tipo": "Concurso Público",
+      "prazo": "2026-12-28T23:59:59Z",
+      "link": "https://ted.europa.eu/en/notice/-/detail/837972-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-02T04:11:17.343635+00:00"
+    },
+    {
       "id": "ted-829164-2026",
       "titulo": "Portugal – Serviços de consultoria em matéria de saúde e segurança – CP 29 1299/2026 - Prestação de serviços especializados em dados e inteligência artificial para a saúde",
       "entidade": "Unidade Local de Saúde do Alto Ave, EPE",
@@ -59,7 +71,7 @@
       "link": "https://ted.europa.eu/en/notice/-/detail/829164-2026",
       "fonte": "TED (Tenders Electronic Daily)",
       "madeira": false,
-      "novo": true,
+      "novo": false,
       "detetado_em": "2026-11-30T20:03:49.138386+00:00"
     },
     {
