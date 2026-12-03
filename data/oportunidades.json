@@ -1,19 +1,7 @@
 {
-  "atualizado_em": "2026-12-02T04:11:17.343635+00:00",
-  "total": 15,
+  "atualizado_em": "2026-12-03T08:50:06.101658+00:00",
+  "total": 14,
   "oportunidades": [
-    {
-      "id": "ted-762837-2026",
-      "titulo": "Portugal – Sistemas e dispositivos de vigilância e segurança – PI/726/2026",
-      "entidade": "Polícia Judiciária",
-      "tipo": "Concurso Público",
-      "prazo": "2026-12-02T23:59:59Z",
-      "link": "https://ted.europa.eu/en/notice/-/detail/762837-2026",
-      "fonte": "TED (Tenders Electronic Daily)",
-      "madeira": false,
-      "novo": false,
-      "detetado_em": "2026-11-03T14:55:48.454112+00:00"
-    },
     {
       "id": "ted-812946-2026",
       "titulo": "Portugal – Serviços de consultoria e de programação de software – Aquisição de serviços especializados de manutenção, suporte e evolução da solução de hiperautomação e inteligência artificial da AGSE, I.P.",
@@ -59,7 +47,7 @@
       "link": "https://ted.europa.eu/en/notice/-/detail/837972-2026",
       "fonte": "TED (Tenders Electronic Daily)",
       "madeira": false,
-      "novo": true,
+      "novo": false,
       "detetado_em": "2026-12-02T04:11:17.343635+00:00"
     },
     {
