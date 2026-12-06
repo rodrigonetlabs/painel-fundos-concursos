@@ -1,19 +1,7 @@
 {
-  "atualizado_em": "2026-12-05T16:13:19.620580+00:00",
-  "total": 14,
+  "atualizado_em": "2026-12-06T16:14:15.839389+00:00",
+  "total": 13,
   "oportunidades": [
-    {
-      "id": "ted-812946-2026",
-      "titulo": "Portugal – Serviços de consultoria e de programação de software – Aquisição de serviços especializados de manutenção, suporte e evolução da solução de hiperautomação e inteligência artificial da AGSE, I.P.",
-      "entidade": "Agência para a Gestão do Sistema Educativo, IP",
-      "tipo": "Concurso Público",
-      "prazo": "2026-12-05T23:59:59Z",
-      "link": "https://ted.europa.eu/en/notice/-/detail/812946-2026",
-      "fonte": "TED (Tenders Electronic Daily)",
-      "madeira": false,
-      "novo": false,
-      "detetado_em": "2026-11-23T19:06:09.543962+00:00"
-    },
     {
       "id": "ted-785330-2026",
       "titulo": "Portugal – Serviços de implementação de software – ISI.PR.26.013 - Evolução do sistema de gestão empresarial e documental com adoção de inteligência artificial na APS",
