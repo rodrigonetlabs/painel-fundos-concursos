@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-06T16:14:15.839389+00:00",
-  "total": 13,
+  "atualizado_em": "2026-12-07T20:38:39.924749+00:00",
+  "total": 14,
   "oportunidades": [
     {
       "id": "ted-785330-2026",
@@ -157,6 +157,18 @@
       "madeira": false,
       "novo": false,
       "detetado_em": "2026-11-16T16:52:57.810686+00:00"
+    },
+    {
+      "id": "ted-847962-2026",
+      "titulo": "Portugal – Serviços de assistência em matéria de software – Serviços de desenvolvimento do ERP em utilização no MP e CSA - Continuity Software Agreement-2027",
+      "entidade": "Município do Porto",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/847962-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-07T20:38:39.924749+00:00"
     }
   ]
 }
