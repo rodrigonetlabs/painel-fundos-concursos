@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T19:24:37.949899+00:00",
+  "atualizado_em": "2026-12-09T22:13:10.481767+00:00",
   "total": 16,
   "oportunidades": [
     {
@@ -179,7 +179,7 @@
       "link": "https://ted.europa.eu/en/notice/-/detail/852592-2026",
       "fonte": "TED (Tenders Electronic Daily)",
       "madeira": false,
-      "novo": true,
+      "novo": false,
       "detetado_em": "2026-12-08T19:24:37.949899+00:00"
     },
     {
@@ -191,7 +191,7 @@
       "link": "https://ted.europa.eu/en/notice/-/detail/853689-2026",
       "fonte": "TED (Tenders Electronic Daily)",
       "madeira": false,
-      "novo": true,
+      "novo": false,
       "detetado_em": "2026-12-08T19:24:37.949899+00:00"
     }
   ]
