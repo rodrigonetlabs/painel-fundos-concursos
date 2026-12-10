@@ -1,19 +1,7 @@
 {
-  "atualizado_em": "2026-12-09T22:13:10.481767+00:00",
-  "total": 16,
+  "atualizado_em": "2026-12-10T23:53:48.638268+00:00",
+  "total": 25,
   "oportunidades": [
-    {
-      "id": "ted-785330-2026",
-      "titulo": "Portugal – Serviços de implementação de software – ISI.PR.26.013 - Evolução do sistema de gestão empresarial e documental com adoção de inteligência artificial na APS",
-      "entidade": "APS - Administração dos Portos de Sines e do Algarve, SA",
-      "tipo": "Concurso Público",
-      "prazo": "2026-12-09T23:59:59Z",
-      "link": "https://ted.europa.eu/en/notice/-/detail/785330-2026",
-      "fonte": "TED (Tenders Electronic Daily)",
-      "madeira": false,
-      "novo": false,
-      "detetado_em": "2026-11-11T14:59:39.849686+00:00"
-    },
     {
       "id": "ted-826914-2026",
       "titulo": "Portugal – Contadores de água – AQUISIÇÃO DE CONTADORES DE ÁGUA INTELIGENTES, MÓDULOS DE COMUNICAÇÃO E SOFTWARE DE GESTÃO DE DADOS – 2ª FASE",
@@ -193,6 +181,126 @@
       "madeira": false,
       "novo": false,
       "detetado_em": "2026-12-08T19:24:37.949899+00:00"
+    },
+    {
+      "id": "ted-861597-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software à medida – CPI 184/2023/CPI/CD/ECOSSISTEMA DE SERVIÇOS DIGITAIS PRR 2024-2026",
+      "entidade": "Agência para a Reforma Tecnológica do Estado , I. P.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/861597-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
+    },
+    {
+      "id": "ted-861688-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software à medida – CPI 184/2023/CPI/CD/ECOSSISTEMA DE SERVIÇOS DIGITAIS PRR 2024-2026",
+      "entidade": "Agência para a Reforma Tecnológica do Estado, I. P.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/861688-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
+    },
+    {
+      "id": "ted-862249-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software à medida – CPI 184/2023/CPI/CD/ECOSSISTEMA DE SERVIÇOS DIGITAIS PRR 2024-2026",
+      "entidade": "Agência para a Reforma Tecnologica do Estado , I. P.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/862249-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
+    },
+    {
+      "id": "ted-862413-2026",
+      "titulo": "Portugal – Serviços de publicidade – CONCURSO PÚBLICO INTERNACIONAL Nº 40/2026/DCP/DMC/ AQUISIÇÃO DE PARCEIRO MEDIÁTICO",
+      "entidade": "Agência para a Reforma Tecnológica do Estado, IP",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/862413-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
+    },
+    {
+      "id": "ted-862883-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software à medida – CPI 184/2023/CPI/CD/ECOSSISTEMA DE SERVIÇOS DIGITAIS PRR 2024-2026",
+      "entidade": "Agência para a Reforma Tecnológica do Estado, I. P.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/862883-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
+    },
+    {
+      "id": "ted-863065-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software à medida – CPI 184/2023/CPI/CD/ECOSSISTEMA DE SERVIÇOS DIGITAIS PRR 2024-2026",
+      "entidade": "Agência para a Reforma Tecnológica do Estado, I. P.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/863065-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
+    },
+    {
+      "id": "ted-863148-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software à medida – CPI 184/2023/CPI/CD/ECOSSISTEMA DE SERVIÇOS DIGITAIS PRR 2024-2026",
+      "entidade": "Agência para a Reforma Tecnológica do Estado , I. P.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/863148-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
+    },
+    {
+      "id": "ted-863768-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software à medida – CPI 184/2023/CPI/CD/ECOSSISTEMA DE SERVIÇOS DIGITAIS PRR 2024-2026",
+      "entidade": "Agência para a Reforma Tecnológica Administrativa, I. P.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/863768-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
+    },
+    {
+      "id": "ted-863948-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software à medida – CPI 184/2023/CPI/CD/ECOSSISTEMA DE SERVIÇOS DIGITAIS PRR 2024-2026",
+      "entidade": "Agência para a Modernização Administrativa, I. P.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/863948-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
+    },
+    {
+      "id": "ted-864142-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software à medida – CPI 184/2023/CPI/CD/ECOSSISTEMA DE SERVIÇOS DIGITAIS PRR 2024-2026",
+      "entidade": "Agência para a Reforma Tecnológica do Estado , I. P.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/864142-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-10T23:53:48.638268+00:00"
     }
   ]
 }
