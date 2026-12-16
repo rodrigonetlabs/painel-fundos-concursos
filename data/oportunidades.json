@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-15T03:22:56.290580+00:00",
-  "total": 25,
+  "atualizado_em": "2026-12-16T02:52:03.361191+00:00",
+  "total": 26,
   "oportunidades": [
     {
       "id": "ted-826914-2026",
@@ -47,7 +47,7 @@
       "link": "https://ted.europa.eu/en/notice/-/detail/865644-2026",
       "fonte": "TED (Tenders Electronic Daily)",
       "madeira": false,
-      "novo": true,
+      "novo": false,
       "detetado_em": "2026-12-15T03:22:56.290580+00:00"
     },
     {
@@ -299,8 +299,20 @@
       "link": "https://ted.europa.eu/en/notice/-/detail/866939-2026",
       "fonte": "TED (Tenders Electronic Daily)",
       "madeira": false,
-      "novo": true,
+      "novo": false,
       "detetado_em": "2026-12-15T03:22:56.290580+00:00"
+    },
+    {
+      "id": "ted-873890-2026",
+      "titulo": "Portugal – Serviços de publicidade – CONCURSO PÚBLICO INTERNACIONAL Nº 40/2026/DCP/DMC/ AQUISIÇÃO DE PARCEIRO MEDIÁTICO",
+      "entidade": "Agência para a Reforma Tecnológica do Estado, IP",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/873890-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-16T02:52:03.361191+00:00"
     }
   ]
 }
