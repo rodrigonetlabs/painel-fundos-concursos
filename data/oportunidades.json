@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-16T17:51:05.124541+00:00",
-  "total": 26,
+  "atualizado_em": "2026-12-17T14:04:15.058985+00:00",
+  "total": 29,
   "oportunidades": [
     {
       "id": "ted-826914-2026",
@@ -49,6 +49,18 @@
       "madeira": false,
       "novo": false,
       "detetado_em": "2026-12-15T03:22:56.290580+00:00"
+    },
+    {
+      "id": "ted-878726-2026",
+      "titulo": "Portugal – Servidores informáticos – Instalação de dois servidores otimizados para cargas de trabalho de Inteligência Artificial.",
+      "entidade": "Município do Porto",
+      "tipo": "Concurso Público",
+      "prazo": "2027-01-14T17:00:59Z",
+      "link": "https://ted.europa.eu/en/notice/-/detail/878726-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-17T14:04:15.058985+00:00"
     },
     {
       "id": "ted-67886-2026",
@@ -313,6 +325,30 @@
       "madeira": false,
       "novo": false,
       "detetado_em": "2026-12-16T02:52:03.361191+00:00"
+    },
+    {
+      "id": "ted-876380-2026",
+      "titulo": "Portugal – Serviços relacionados com a informática – (DAG) Aquisição de Serviços de Transformação Digital, Migração de Dados, Formação e Implementação de Sistemas de Cuidados de Saúde nas Unidades Locais de Saúde – Pilar 3 – PRR (20250224)",
+      "entidade": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/876380-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-17T14:04:15.058985+00:00"
+    },
+    {
+      "id": "ted-878235-2026",
+      "titulo": "Portugal – Serviços relacionados com a informática – (DAG) aquisição de serviços de transformação digital, migração e consolidação de dados em Agrupamento de Centros de Saúde (ACES) nas Unidades Locais de Saúde (ULS) para o Pilar 3 (PRR) [20250174]",
+      "entidade": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/878235-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-17T14:04:15.058985+00:00"
     }
   ]
 }
