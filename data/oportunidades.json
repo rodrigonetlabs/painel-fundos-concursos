@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-20T13:07:44.341947+00:00",
-  "total": 30,
+  "atualizado_em": "2026-12-21T16:44:25.811834+00:00",
+  "total": 32,
   "oportunidades": [
     {
       "id": "ted-826914-2026",
@@ -73,6 +73,18 @@
       "madeira": false,
       "novo": false,
       "detetado_em": "2026-12-18T13:43:23.125916+00:00"
+    },
+    {
+      "id": "ted-885533-2026",
+      "titulo": "Portugal – Contadores de água – AQUISIÇÃO DE CONTADORES DE ÁGUA INTELIGENTES, MÓDULOS DE COMUNICAÇÃO E SOFTWARE DE GESTÃO DE DADOS – 2ª FASE",
+      "entidade": "Penafiel Verde, EM",
+      "tipo": "Concurso Público",
+      "prazo": "2027-02-04T23:59:59Z",
+      "link": "https://ted.europa.eu/en/notice/-/detail/885533-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-21T16:44:25.811834+00:00"
     },
     {
       "id": "ted-67886-2026",
@@ -361,6 +373,18 @@
       "madeira": false,
       "novo": false,
       "detetado_em": "2026-12-17T14:04:15.058985+00:00"
+    },
+    {
+      "id": "ted-885435-2026",
+      "titulo": "Portugal – Serviços de desenvolvimento de software para apoio a decisões empresariais (business intelligence) – Aquisição e implementação de ferramentas informáticas no âmbito da estratégia de transformação digital da supervisão",
+      "entidade": "Autoridade de Supervisão de Seguros e Fundos de Pensões",
+      "tipo": "Concurso Público",
+      "prazo": null,
+      "link": "https://ted.europa.eu/en/notice/-/detail/885435-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-21T16:44:25.811834+00:00"
     }
   ]
 }
