@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-22T14:52:29.212955+00:00",
-  "total": 33,
+  "atualizado_em": "2026-12-23T14:43:44.814454+00:00",
+  "total": 34,
   "oportunidades": [
     {
       "id": "ted-826914-2026",
@@ -85,6 +85,18 @@
       "madeira": false,
       "novo": false,
       "detetado_em": "2026-12-21T16:44:25.811834+00:00"
+    },
+    {
+      "id": "ted-899081-2026",
+      "titulo": "Portugal – Serviços de implementação de software – ISI.PR.26.013 - Evolução do sistema de gestão empresarial e documental com adoção de inteligência artificial na APS",
+      "entidade": "APS - Administração dos Portos de Sines e do Algarve, SA",
+      "tipo": "Concurso Público",
+      "prazo": "2027-02-05T23:59:59Z",
+      "link": "https://ted.europa.eu/en/notice/-/detail/899081-2026",
+      "fonte": "TED (Tenders Electronic Daily)",
+      "madeira": false,
+      "novo": true,
+      "detetado_em": "2026-12-23T14:43:44.814454+00:00"
     },
     {
       "id": "ted-67886-2026",
@@ -395,7 +407,7 @@
       "link": "https://ted.europa.eu/en/notice/-/detail/890679-2026",
       "fonte": "TED (Tenders Electronic Daily)",
       "madeira": false,
-      "novo": true,
+      "novo": false,
       "detetado_em": "2026-12-22T14:52:29.212955+00:00"
     }
   ]
