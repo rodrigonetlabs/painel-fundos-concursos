@@ -1,31 +1,7 @@
 {
-  "atualizado_em": "2026-12-28T17:36:36.952185+00:00",
-  "total": 34,
+  "atualizado_em": "2026-12-29T15:41:16.907968+00:00",
+  "total": 32,
   "oportunidades": [
-    {
-      "id": "ted-826914-2026",
-      "titulo": "Portugal – Contadores de água – AQUISIÇÃO DE CONTADORES DE ÁGUA INTELIGENTES, MÓDULOS DE COMUNICAÇÃO E SOFTWARE DE GESTÃO DE DADOS – 2ª FASE",
-      "entidade": "Penafiel Verde, EM",
-      "tipo": "Concurso Público",
-      "prazo": "2026-12-28T23:59:59Z",
-      "link": "https://ted.europa.eu/en/notice/-/detail/826914-2026",
-      "fonte": "TED (Tenders Electronic Daily)",
-      "madeira": false,
-      "novo": false,
-      "detetado_em": "2026-11-27T17:19:49.851747+00:00"
-    },
-    {
-      "id": "ted-837972-2026",
-      "titulo": "Portugal – Serviços de implementação de software – ISI.PR.26.013 - Evolução do sistema de gestão empresarial e documental com adoção de inteligência artificial na APS",
-      "entidade": "APS - Administração dos Portos de Sines e do Algarve, SA",
-      "tipo": "Concurso Público",
-      "prazo": "2026-12-28T23:59:59Z",
-      "link": "https://ted.europa.eu/en/notice/-/detail/837972-2026",
-      "fonte": "TED (Tenders Electronic Daily)",
-      "madeira": false,
-      "novo": false,
-      "detetado_em": "2026-12-02T04:11:17.343635+00:00"
-    },
     {
       "id": "ted-829164-2026",
       "titulo": "Portugal – Serviços de consultoria em matéria de saúde e segurança – CP 29 1299/2026 - Prestação de serviços especializados em dados e inteligência artificial para a saúde",
